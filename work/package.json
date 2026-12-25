@@ -1,0 +1,18 @@
+{
+  "name": "nightshift",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node drivecheck.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0",
+    "three": "^0.174.0"
+  },
+  "private": true
+}
